@@ -1,0 +1,1102 @@
+r21010
+
+Semilla: 67
+Tiempo de computo: 1229.63 seg
+Valor Función Objetivo: 3.85263e+007
+Cantidad de iteraciones: 20000
+Distancia total recorrida: 35110.3
+Tiempo total de viaje: 224629
+Vehiculos usados: 38
+Tardanza total: 1355.36
+Solución:
+
+Depósito 0(X=123.88, Y=118.58)
+    Vehículo 1:
+        Ruta:      D0 -> 84 -> 238 -> 784 -> 473 -> 831 -> 253 -> 146 -> 619 -> 763 -> 565 -> 962 -> 860 -> 243 -> D0
+        Carga:     230/1000
+        Distancia: 436
+        Tiempo:    6209.01 seg
+    Vehículo 2:
+        Ruta:      D0 -> 295 -> 826 -> 899 -> 536 -> 953 -> 991 -> 778 -> 754 -> 640 -> 345 -> 866 -> 108 -> 654 -> 709 -> 120 -> 674 -> 142 -> 62 -> 433 -> 225 -> 938 -> 498 -> 107 -> 943 -> 947 -> 608 -> 455 -> 477 -> 383 -> 331 -> 756 -> 518 -> 470 -> 504 -> 460 -> 906 -> 10 -> 774 -> 841 -> 656 -> 670 -> 190 -> 606 -> 775 -> 553 -> 400 -> 743 -> D0
+        Carga:     856/1000
+        Distancia: 1447.46
+        Tiempo:    6357.65 seg
+    Vehículo 3:
+        Ruta:      D0 -> 915 -> 765 -> 932 -> 558 -> 236 -> 16 -> 737 -> 52 -> 868 -> 527 -> 967 -> 918 -> 891 -> 305 -> 505 -> 981 -> 789 -> D0
+        Carga:     295/1000
+        Distancia: 556.03
+        Tiempo:    5824.05 seg
+    Vehículo 4:
+        Ruta:      D0 -> 59 -> 490 -> 381 -> 951 -> 350 -> 818 -> 421 -> 279 -> 816 -> 368 -> 283 -> 795 -> 275 -> 437 -> 781 -> 499 -> 237 -> 922 -> 524 -> D0
+        Carga:     435/1000
+        Distancia: 566.156
+        Tiempo:    4149.28 seg
+    Vehículo 5:
+        Ruta:      D0 -> 22 -> 934 -> 204 -> 782 -> 77 -> 385 -> 306 -> 239 -> 611 -> 43 -> 293 -> 588 -> 748 -> 174 -> 466 -> 375 -> 362 -> 44 -> 721 -> 845 -> 173 -> 617 -> 507 -> 746 -> D0
+        Carga:     467/1000
+        Distancia: 755.516
+        Tiempo:    5764.67 seg
+    Vehículo 6:
+        Ruta:      D0 -> 80 -> 986 -> 805 -> 113 -> 193 -> 141 -> 339 -> 648 -> 309 -> 701 -> 960 -> 104 -> 117 -> 706 -> 613 -> 909 -> 579 -> 45 -> 407 -> 360 -> 232 -> 955 -> 277 -> 804 -> 398 -> 266 -> 222 -> 767 -> 406 -> 463 -> 140 -> 42 -> 8 -> 581 -> D0
+        Carga:     603/1000
+        Distancia: 981.065
+        Tiempo:    6503.1 seg
+    Vehículo 7:
+        Ruta:      D0 -> 41 -> 672 -> 325 -> 786 -> 446 -> 491 -> 310 -> 985 -> 328 -> 905 -> 609 -> 824 -> 114 -> 521 -> 526 -> 376 -> 525 -> 541 -> 366 -> 138 -> 267 -> 158 -> D0
+        Carga:     417/1000
+        Distancia: 562.48
+        Tiempo:    6095.34 seg
+    Vehículo 8:
+        Ruta:      D0 -> 644 -> 12 -> 30 -> 966 -> 697 -> 51 -> 696 -> 182 -> 143 -> 814 -> 842 -> 595 -> 963 -> 857 -> 647 -> 734 -> 304 -> 302 -> 911 -> D0
+        Carga:     328/1000
+        Distancia: 735.012
+        Tiempo:    6022.21 seg
+    Vehículo 9:
+        Ruta:      D0 -> 258 -> 601 -> 777 -> 970 -> 663 -> 591 -> 70 -> 971 -> 901 -> 480 -> 570 -> 17 -> 883 -> 418 -> 545 -> 118 -> 859 -> 394 -> 414 -> 994 -> 336 -> 944 -> 710 -> 137 -> 273 -> 415 -> D0
+        Carga:     492/1000
+        Distancia: 1127
+        Tiempo:    6885.58 seg
+    Vehículo 10:
+        Ruta:      D0 -> 925 -> 666 -> 133 -> 180 -> 711 -> 851 -> 939 -> 628 -> 485 -> 634 -> 796 -> 169 -> 461 -> 326 -> 497 -> 166 -> 300 -> 723 -> 712 -> 535 -> 240 -> 48 -> 995 -> 147 -> D0
+        Carga:     469/1000
+        Distancia: 954.381
+        Tiempo:    5924.3 seg
+
+
+Depósito 1(X=385.43, Y=384.69)
+    Vehículo 1:
+        Ruta:      D1 -> 197 -> 276 -> 301 -> 936 -> 766 -> 468 -> 38 -> 902 -> 135 -> 882 -> 355 -> 874 -> 453 -> 750 -> 154 -> 539 -> D1
+        Carga:     290/1000
+        Distancia: 543.769
+        Tiempo:    7088.89 seg
+    Vehículo 2:
+        Ruta:      D1 -> 459 -> 837 -> 162 -> 61 -> 760 -> 33 -> 18 -> 551 -> 172 -> 391 -> 271 -> 282 -> 843 -> 976 -> 221 -> 747 -> 4 -> 929 -> 615 -> 24 -> 982 -> 419 -> 352 -> 159 -> 791 -> 755 -> 123 -> 434 -> 121 -> 958 -> 335 -> 5 -> 260 -> 90 -> 296 -> 322 -> 974 -> 854 -> 964 -> D1
+        Carga:     685/1000
+        Distancia: 1517.24
+        Tiempo:    6235.38 seg
+    Vehículo 3:
+        Ruta:      D1 -> 968 -> 334 -> 573 -> 341 -> 554 -> 817 -> 439 -> 543 -> 863 -> 532 -> 567 -> 707 -> 34 -> 66 -> 999 -> D1
+        Carga:     271/1000
+        Distancia: 529.62
+        Tiempo:    5186.42 seg
+    Vehículo 4:
+        Ruta:      D1 -> 358 -> 592 -> 128 -> 164 -> 722 -> 211 -> 96 -> 483 -> 989 -> 205 -> 873 -> D1
+        Carga:     181/1000
+        Distancia: 457.883
+        Tiempo:    4749.33 seg
+    Vehículo 5:
+        Ruta:      D1 -> 836 -> 904 -> 700 -> 85 -> 935 -> 819 -> 821 -> 285 -> 691 -> 86 -> 897 -> D1
+        Carga:     194/1000
+        Distancia: 399.624
+        Tiempo:    5872.73 seg
+    Vehículo 6:
+        Ruta:      D1 -> 564 -> 481 -> 872 -> 183 -> 569 -> 489 -> 346 -> 517 -> 163 -> 578 -> 641 -> 388 -> 621 -> 122 -> 940 -> 101 -> 420 -> 961 -> 745 -> 511 -> 69 -> 604 -> 189 -> 374 -> 529 -> 725 -> 727 -> 320 -> 207 -> 487 -> 520 -> 716 -> 542 -> 58 -> 287 -> D1
+        Carga:     669/1000
+        Distancia: 998.76
+        Tiempo:    5887.4 seg
+    Vehículo 7:
+        Ruta:      D1 -> 351 -> 201 -> 332 -> 112 -> 927 -> 353 -> 82 -> 28 -> 584 -> 151 -> 403 -> 509 -> 956 -> 688 -> 680 -> 864 -> 99 -> 109 -> 945 -> 380 -> 808 -> D1
+        Carga:     397/1000
+        Distancia: 605.386
+        Tiempo:    4630.74 seg
+    Vehículo 8:
+        Ruta:      D1 -> 988 -> 840 -> 972 -> 263 -> 314 -> 726 -> 261 -> 479 -> 772 -> 462 -> 9 -> 181 -> 664 -> 242 -> 937 -> 730 -> 252 -> 472 -> D1
+        Carga:     278/1000
+        Distancia: 757.021
+        Tiempo:    5748.31 seg
+    Vehículo 9:
+        Ruta:      D1 -> 677 -> 846 -> 550 -> 451 -> 513 -> 812 -> 893 -> 715 -> 600 -> 577 -> 614 -> 270 -> 682 -> D1
+        Carga:     206/1000
+        Distancia: 413.774
+        Tiempo:    5505.82 seg
+    Vehículo 10:
+        Ruta:      D1 -> 436 -> 917 -> 852 -> 594 -> 73 -> 454 -> 220 -> 313 -> 251 -> 493 -> 977 -> 250 -> 269 -> 849 -> 203 -> 653 -> 286 -> 389 -> 413 -> 681 -> 199 -> 226 -> 560 -> 200 -> 247 -> 713 -> 359 -> 23 -> 555 -> 156 -> 195 -> 46 -> 213 -> 759 -> 954 -> 714 -> D1
+        Carga:     679/1000
+        Distancia: 1094.85
+        Tiempo:    5916.68 seg
+
+
+Depósito 2(X=127.99, Y=367.3)
+    Vehículo 1:
+        Ruta:      D2 -> 731 -> 599 -> 549 -> 914 -> 280 -> 1000 -> 327 -> 587 -> 161 -> 321 -> 655 -> 465 -> 665 -> 625 -> 329 -> 973 -> 667 -> 426 -> D2
+        Carga:     371/1000
+        Distancia: 722.959
+        Tiempo:    6426.38 seg
+    Vehículo 2:
+        Ruta:      D2 -> 583 -> 72 -> 548 -> 807 -> 139 -> 880 -> 984 -> 364 -> 386 -> 703 -> 168 -> 530 -> 405 -> 54 -> 208 -> 417 -> 698 -> 278 -> 448 -> 47 -> 920 -> 916 -> 514 -> 764 -> 212 -> 933 -> 979 -> 130 -> 495 -> 343 -> 57 -> 689 -> 312 -> D2
+        Carga:     552/1000
+        Distancia: 1177.49
+        Tiempo:    6181.97 seg
+    Vehículo 3:
+        Ruta:      D2 -> 150 -> 192 -> 231 -> 633 -> 924 -> 646 -> 729 -> 440 -> 687 -> 799 -> 129 -> 317 -> 471 -> 626 -> 71 -> 869 -> 292 -> 56 -> 980 -> 855 -> 919 -> 566 -> 196 -> 501 -> 333 -> 149 -> 53 -> 787 -> 431 -> 801 -> D2
+        Carga:     495/1000
+        Distancia: 1188.25
+        Tiempo:    6450.84 seg
+    Vehículo 4:
+        Ruta:      D2 -> 316 -> 946 -> 349 -> 662 -> 89 -> 76 -> 37 -> 257 -> 910 -> 395 -> 255 -> 456 -> 111 -> 377 -> 833 -> 228 -> 813 -> 244 -> 131 -> 132 -> 1 -> 890 -> 315 -> 482 -> 492 -> 629 -> 931 -> 790 -> 699 -> 810 -> 516 -> 823 -> 291 -> 768 -> 93 -> 728 -> 735 -> 272 -> 822 -> 762 -> 281 -> 294 -> 557 -> 912 -> 848 -> 290 -> D2
+        Carga:     831/1000
+        Distancia: 1951.54
+        Tiempo:    6579.21 seg
+    Vehículo 5:
+        Ruta:      D2 -> 678 -> 124 -> 155 -> 435 -> 522 -> 198 -> 354 -> 484 -> 957 -> 494 -> 323 -> 752 -> 210 -> 307 -> 187 -> 384 -> 741 -> 593 -> 241 -> 506 -> D2
+        Carga:     328/1000
+        Distancia: 572.113
+        Tiempo:    5981.8 seg
+    Vehículo 6:
+        Ruta:      D2 -> 39 -> 36 -> 802 -> 547 -> 983 -> 469 -> 397 -> 649 -> 705 -> 736 -> 7 -> 563 -> 387 -> 602 -> 49 -> 318 -> 835 -> 610 -> 811 -> 996 -> 209 -> 941 -> 788 -> 194 -> 106 -> 732 -> 533 -> 660 -> 382 -> 218 -> 445 -> 510 -> 827 -> 627 -> 861 -> 103 -> 607 -> 134 -> 265 -> 585 -> 392 -> 214 -> 60 -> 959 -> 177 -> 372 -> 87 -> 95 -> 411 -> 184 -> 887 -> D2
+        Carga:     905/1000
+        Distancia: 1877.75
+        Tiempo:    6998.92 seg
+    Vehículo 7:
+        Ruta:      D2 -> 393 -> 832 -> 616 -> 246 -> 865 -> 110 -> 657 -> 758 -> 13 -> 572 -> 115 -> 757 -> 858 -> 474 -> 144 -> D2
+        Carga:     266/1000
+        Distancia: 444.099
+        Tiempo:    5592.83 seg
+    Vehículo 8:
+        Ruta:      D2 -> 337 -> 561 -> 889 -> 686 -> 879 -> 815 -> 635 -> 892 -> 458 -> 264 -> 771 -> 618 -> 544 -> 780 -> 895 -> 464 -> 596 -> 978 -> 702 -> 671 -> 338 -> 179 -> 452 -> 896 -> 303 -> 930 -> 330 -> 126 -> 997 -> 907 -> 171 -> 202 -> D2
+        Carga:     576/1000
+        Distancia: 1120.25
+        Tiempo:    5939.74 seg
+    Vehículo 9:
+        Ruta:      D2 -> 476 -> 740 -> 668 -> 867 -> 556 -> 160 -> 399 -> 186 -> 992 -> 401 -> D2
+        Carga:     156/1000
+        Distancia: 326.621
+        Tiempo:    3980.06 seg
+    Vehículo 10:
+        Ruta:      D2 -> 235 -> 284 -> 806 -> 20 -> 170 -> 288 -> 785 -> 575 -> 176 -> 562 -> 175 -> 249 -> 638 -> 875 -> 88 -> 876 -> 21 -> 125 -> 438 -> D2
+        Carga:     332/1000
+        Distancia: 753.665
+        Tiempo:    5644.27 seg
+
+
+Depósito 3(X=377.53, Y=136.62)
+    Vehículo 1:
+        Ruta:      D3 -> 449 -> 432 -> 67 -> 828 -> 598 -> 632 -> 219 -> 227 -> 694 -> 586 -> 885 -> 975 -> 834 -> 829 -> 761 -> 152 -> 685 -> 167 -> 442 -> 508 -> 404 -> 744 -> 928 -> 102 -> 552 -> 559 -> 379 -> 684 -> 884 -> 773 -> 268 -> 623 -> 254 -> 289 -> 582 -> 233 -> 94 -> 643 -> 444 -> 178 -> 396 -> 637 -> 245 -> 878 -> 370 -> 965 -> 127 -> 3 -> 348 -> 165 -> 888 -> 27 -> 870 -> 230 -> 779 -> D3
+        Carga:     999/1000
+        Distancia: 1881.62
+        Tiempo:    6089.23 seg
+    Vehículo 2:
+        Ruta:      D3 -> 792 -> 412 -> 820 -> 847 -> 11 -> 908 -> 428 -> 153 -> 719 -> 75 -> 673 -> 215 -> 457 -> 450 -> 373 -> 15 -> 92 -> 443 -> 424 -> 408 -> 367 -> 574 -> 612 -> 531 -> 2 -> 903 -> 486 -> 753 -> 923 -> 724 -> 661 -> 659 -> 496 -> 948 -> 234 -> 223 -> 751 -> 749 -> 642 -> 369 -> 311 -> 844 -> 515 -> 675 -> 361 -> 949 -> 157 -> 467 -> 589 -> 926 -> 652 -> 658 -> 410 -> 519 -> D3
+        Carga:     899/1000
+        Distancia: 2233.85
+        Tiempo:    7097.43 seg
+    Vehículo 3:
+        Ruta:      D3 -> 624 -> 921 -> 993 -> 116 -> 898 -> 191 -> 503 -> 850 -> 738 -> 718 -> 987 -> 423 -> 475 -> 528 -> 64 -> 91 -> 425 -> 416 -> 148 -> 636 -> 620 -> 63 -> 98 -> 590 -> 324 -> 447 -> 650 -> 645 -> 695 -> 830 -> 597 -> D3
+        Carga:     563/1000
+        Distancia: 1131.73
+        Tiempo:    5641.86 seg
+    Vehículo 4:
+        Ruta:      D3 -> 185 -> 429 -> 409 -> 68 -> 29 -> 32 -> 913 -> 605 -> 216 -> 136 -> 365 -> 797 -> 363 -> 206 -> 119 -> 478 -> 297 -> 540 -> 422 -> 683 -> 427 -> 690 -> 862 -> 969 -> 733 -> 97 -> 35 -> 105 -> 537 -> D3
+        Carga:     512/1000
+        Distancia: 1109.65
+        Tiempo:    6004.5 seg
+    Vehículo 5:
+        Ruta:      D3 -> 769 -> 256 -> 571 -> 378 -> 631 -> 502 -> 55 -> 546 -> 83 -> 523 -> 224 -> 299 -> 692 -> 402 -> 100 -> 580 -> 950 -> D3
+        Carga:     343/1000
+        Distancia: 639.42
+        Tiempo:    6824.83 seg
+    Vehículo 6:
+        Ruta:      D3 -> 25 -> 500 -> 274 -> 776 -> 538 -> 783 -> 357 -> 630 -> 319 -> 217 -> 800 -> 188 -> 298 -> 81 -> 856 -> 40 -> 952 -> 534 -> 14 -> 900 -> 990 -> 622 -> D3
+        Carga:     390/1000
+        Distancia: 615.401
+        Tiempo:    4328.06 seg
+    Vehículo 7:
+        Ruta:      D3 -> 145 -> 739 -> 803 -> 704 -> 371 -> 809 -> 793 -> 512 -> 639 -> 798 -> 871 -> 347 -> 794 -> 770 -> 877 -> 708 -> 488 -> 717 -> 853 -> 742 -> 676 -> 26 -> 894 -> 340 -> 669 -> 720 -> 248 -> 259 -> 998 -> 356 -> 31 -> 942 -> 603 -> 679 -> 576 -> 50 -> 839 -> 390 -> 6 -> 19 -> 229 -> 881 -> 568 -> D3
+        Carga:     818/1000
+        Distancia: 1476.64
+        Tiempo:    6033.93 seg
+    Vehículo 8:
+        Ruta:      D3 -> 825 -> 308 -> 693 -> 262 -> 79 -> 342 -> 78 -> 74 -> 441 -> 886 -> 65 -> 344 -> 651 -> 838 -> 430 -> D3
+        Carga:     340/1000
+        Distancia: 448.239
+        Tiempo:    6276.71 seg
+
+
+=== Nodos Penalizados ===
+
+Cliente 84: llegada=6.93619, ventana=[1261, 1761], espera=1254.06
+
+Cliente 784: llegada=1373.41, ventana=[1539, 1963], espera=165.591
+
+Cliente 253: llegada=1674.87, ventana=[2233, 2718], espera=558.132
+
+Cliente 619: llegada=2285.03, ventana=[2627, 3017], espera=341.97
+
+Cliente 763: llegada=2659.36, ventana=[3883, 4342], espera=1223.64
+
+Cliente 565: llegada=3913.62, ventana=[4762, 5169], espera=848.384
+
+Cliente 962: llegada=4777.66, ventana=[5194, 5621], espera=416.343
+
+Cliente 860: llegada=5209.1, ventana=[6042, 6555], espera=832.901
+
+Cliente 243: llegada=6098.01, ventana=[6100, 6565], espera=1.98913
+
+Cliente 295: llegada=22.2771, ventana=[563, 1109], espera=540.723
+
+Cliente 953: llegada=697.166, ventana=[713, 1221], espera=15.834
+
+Cliente 991: llegada=733, ventana=[906, 1436], espera=173
+
+Cliente 345: llegada=1034.77, ventana=[1046, 1515], espera=11.2347
+
+Cliente 709: llegada=1153.62, ventana=[1195, 1659], espera=41.3843
+
+Cliente 142: llegada=1280.63, ventana=[1329, 1876], espera=48.3746
+
+Cliente 62: llegada=1351.53, ventana=[1703, 2293], espera=351.47
+
+Cliente 225: llegada=1773.59, ventana=[2898, 3435], espera=1124.41
+
+Cliente 938: llegada=2914.71, ventana=[2962, 3442], espera=47.2918
+
+Cliente 107: llegada=3148.21, ventana=[3205, 3840], espera=56.7904
+
+Cliente 455: llegada=3428.58, ventana=[2824, 3281], tardanza=147.579
+
+Cliente 477: llegada=3444.66, ventana=[3744, 4276], espera=299.338
+
+Cliente 383: llegada=3807.26, ventana=[4023, 4503], espera=215.737
+
+Cliente 470: llegada=4154.61, ventana=[4220, 4770], espera=65.3892
+
+Cliente 774: llegada=4376.61, ventana=[4430, 4993], espera=53.395
+
+Cliente 190: llegada=4710.02, ventana=[4737, 5261], espera=26.9762
+
+Cliente 553: llegada=4826.71, ventana=[5616, 6163], espera=789.29
+
+Cliente 400: llegada=5651.46, ventana=[6231, 6799], espera=579.544
+
+Cliente 915: llegada=82.5299, ventana=[693, 1202], espera=610.47
+
+Cliente 932: llegada=782.603, ventana=[1421, 1991], espera=638.397
+
+Cliente 558: llegada=1447.64, ventana=[940, 1432], tardanza=15.6433
+
+Cliente 737: llegada=1553.61, ventana=[2330, 2816], espera=776.387
+
+Cliente 52: llegada=2353.34, ventana=[3649, 4084], espera=1295.66
+
+Cliente 527: llegada=3712.45, ventana=[3829, 4452], espera=116.55
+
+Cliente 967: llegada=3885.27, ventana=[4570, 5059], espera=684.729
+
+Cliente 891: llegada=4627.39, ventana=[5272, 5750], espera=644.609
+
+Cliente 305: llegada=5319.48, ventana=[5572, 6012], espera=252.517
+
+Cliente 505: llegada=5597.3, ventana=[5676, 6111], espera=78.7029
+
+Cliente 59: llegada=113.015, ventana=[164, 589], espera=50.9846
+
+Cliente 283: llegada=486.21, ventana=[1785, 2191], espera=1298.79
+
+Cliente 795: llegada=1829.06, ventana=[2333, 2751], espera=503.941
+
+Cliente 781: llegada=2447.62, ventana=[2695, 3167], espera=247.385
+
+Cliente 237: llegada=2742.26, ventana=[3762, 4157], espera=1019.74
+
+Cliente 922: llegada=3782.63, ventana=[3820, 4285], espera=37.3699
+
+Cliente 524: llegada=3885.08, ventana=[4120, 4570], espera=234.918
+
+Cliente 22: llegada=43.8122, ventana=[387, 833], espera=343.188
+
+Cliente 77: llegada=486.367, ventana=[2005, 2656], espera=1518.63
+
+Cliente 239: llegada=2119.33, ventana=[2292, 2840], espera=172.673
+
+Cliente 174: llegada=2496.6, ventana=[2612, 3039], espera=115.4
+
+Cliente 466: llegada=2658.77, ventana=[2154, 2655], tardanza=3.76955
+
+Cliente 362: llegada=2732.27, ventana=[3022, 3480], espera=289.732
+
+Cliente 44: llegada=3046.32, ventana=[3837, 4389], espera=790.682
+
+Cliente 845: llegada=3905.26, ventana=[4134, 4557], espera=228.738
+
+Cliente 617: llegada=4307.85, ventana=[4395, 4870], espera=87.1548
+
+Cliente 507: llegada=4415.05, ventana=[5638, 6100], espera=1222.95
+
+Cliente 80: llegada=64.9768, ventana=[478, 979], espera=413.023
+
+Cliente 986: llegada=494.708, ventana=[498, 1010], espera=3.2918
+
+Cliente 141: llegada=670.302, ventana=[1237, 1652], espera=566.698
+
+Cliente 339: llegada=1273.31, ventana=[1567, 2137], espera=293.694
+
+Cliente 701: llegada=1697.46, ventana=[2236, 2773], espera=538.539
+
+Cliente 960: llegada=2269.77, ventana=[1709, 2206], tardanza=63.7697
+
+Cliente 706: llegada=2412.54, ventana=[2886, 3362], espera=473.463
+
+Cliente 579: llegada=2957.58, ventana=[3159, 3598], espera=201.424
+
+Cliente 45: llegada=3176.21, ventana=[3641, 4084], espera=464.789
+
+Cliente 277: llegada=3872.94, ventana=[4022, 4535], espera=149.059
+
+Cliente 767: llegada=4183.28, ventana=[4208, 4620], espera=24.7245
+
+Cliente 406: llegada=4226.54, ventana=[4494, 5012], espera=267.456
+
+Cliente 42: llegada=4572.55, ventana=[4624, 5091], espera=51.4471
+
+Cliente 581: llegada=4682.58, ventana=[6417, 6916], espera=1734.42
+
+Cliente 41: llegada=45.1481, ventana=[589, 1166], espera=543.852
+
+Cliente 672: llegada=639.706, ventana=[967, 1490], espera=327.294
+
+Cliente 310: llegada=1124.38, ventana=[2067, 2432], espera=942.623
+
+Cliente 905: llegada=2174.38, ventana=[2274, 2722], espera=99.6186
+
+Cliente 824: llegada=2318.51, ventana=[2829, 3346], espera=510.492
+
+Cliente 525: llegada=2986.81, ventana=[4155, 4602], espera=1168.19
+
+Cliente 366: llegada=4233.14, ventana=[4480, 4974], espera=246.861
+
+Cliente 138: llegada=4517.02, ventana=[4935, 5262], espera=417.981
+
+Cliente 267: llegada=4947.24, ventana=[4990, 5552], espera=42.7639
+
+Cliente 158: llegada=5025.81, ventana=[6039, 6544], espera=1013.19
+
+Cliente 644: llegada=28.5529, ventana=[490, 966], espera=461.447
+
+Cliente 12: llegada=561.098, ventana=[690, 1168], espera=128.902
+
+Cliente 30: llegada=709, ventana=[2052, 2589], espera=1343
+
+Cliente 697: llegada=2142.66, ventana=[2492, 2957], espera=349.344
+
+Cliente 696: llegada=2582.77, ventana=[2881, 3409], espera=298.235
+
+Cliente 143: llegada=2982.31, ventana=[3224, 3841], espera=241.689
+
+Cliente 595: llegada=3329.56, ventana=[3762, 4189], espera=432.439
+
+Cliente 857: llegada=3859.36, ventana=[4317, 4889], espera=457.637
+
+Cliente 647: llegada=4339.21, ventana=[3840, 4326], tardanza=13.2066
+
+Cliente 304: llegada=4425.44, ventana=[4641, 5104], espera=215.561
+
+Cliente 302: llegada=4670.31, ventana=[5242, 5707], espera=571.687
+
+Cliente 911: llegada=5349.74, ventana=[5947, 6423], espera=597.261
+
+Cliente 258: llegada=85.9676, ventana=[750, 1167], espera=664.032
+
+Cliente 601: llegada=790, ventana=[947, 1406], espera=157
+
+Cliente 777: llegada=1006.25, ventana=[1013, 1451], espera=6.74556
+
+Cliente 663: llegada=1107.9, ventana=[2298, 2717], espera=1190.1
+
+Cliente 591: llegada=2312, ventana=[2989, 3438], espera=677
+
+Cliente 70: llegada=3067.68, ventana=[3278, 3778], espera=210.32
+
+Cliente 570: llegada=3471.52, ventana=[2899, 3424], tardanza=47.524
+
+Cliente 17: llegada=3507.7, ventana=[4124, 4541], espera=616.304
+
+Cliente 418: llegada=4210.81, ventana=[4652, 5133], espera=441.186
+
+Cliente 118: llegada=4723.75, ventana=[4885, 5293], espera=161.253
+
+Cliente 394: llegada=4970.54, ventana=[5083, 5597], espera=112.463
+
+Cliente 414: llegada=5211.6, ventana=[4814, 5186], tardanza=25.596
+
+Cliente 336: llegada=5307.62, ventana=[5382, 5797], espera=74.3784
+
+Cliente 944: llegada=5401.43, ventana=[5932, 6410], espera=530.566
+
+Cliente 710: llegada=5983.77, ventana=[6641, 7076], espera=657.227
+
+Cliente 925: llegada=19.3005, ventana=[1870, 2309], espera=1850.7
+
+Cliente 711: llegada=2029.74, ventana=[2048, 2630], espera=18.2605
+
+Cliente 628: llegada=2216.32, ventana=[2830, 3200], espera=613.683
+
+Cliente 485: llegada=2878.48, ventana=[3264, 3711], espera=385.516
+
+Cliente 634: llegada=3289.26, ventana=[3992, 4477], espera=702.736
+
+Cliente 796: llegada=4006, ventana=[4379, 4772], espera=373
+
+Cliente 461: llegada=4438.93, ventana=[4508, 5066], espera=69.0739
+
+Cliente 497: llegada=4579.48, ventana=[4826, 5261], espera=246.517
+
+Cliente 166: llegada=4869.84, ventana=[4993, 5555], espera=123.162
+
+Cliente 723: llegada=5099.33, ventana=[5222, 5699], espera=122.666
+
+Cliente 48: llegada=5579.66, ventana=[5580, 6041], espera=0.338679
+
+Cliente 147: llegada=5675.74, ventana=[5900, 6290], espera=224.261
+
+Cliente 197: llegada=38.3787, ventana=[761, 1258], espera=722.621
+
+Cliente 301: llegada=815.609, ventana=[1095, 1594], espera=279.391
+
+Cliente 936: llegada=1120.81, ventana=[1208, 1671], espera=87.1886
+
+Cliente 766: llegada=1257.66, ventana=[2044, 2474], espera=786.339
+
+Cliente 468: llegada=2070.76, ventana=[2856, 3406], espera=785.237
+
+Cliente 902: llegada=2933.33, ventana=[3510, 3824], espera=576.669
+
+Cliente 882: llegada=3571.84, ventana=[4587, 5077], espera=1015.16
+
+Cliente 355: llegada=4646.2, ventana=[4878, 5363], espera=231.796
+
+Cliente 874: llegada=4894.4, ventana=[5371, 5749], espera=476.597
+
+Cliente 750: llegada=5454.24, ventana=[6317, 6867], espera=862.756
+
+Cliente 154: llegada=6368.48, ventana=[6516, 7004], espera=147.515
+
+Cliente 539: llegada=6540.14, ventana=[6954, 7428], espera=413.858
+
+Cliente 459: llegada=93.672, ventana=[701, 1172], espera=607.328
+
+Cliente 837: llegada=739.302, ventana=[1031, 1568], espera=291.698
+
+Cliente 18: llegada=1241, ventana=[1470, 1994], espera=228.995
+
+Cliente 843: llegada=1710.71, ventana=[1893, 2411], espera=182.289
+
+Cliente 221: llegada=1978.32, ventana=[1435, 1914], tardanza=64.3209
+
+Cliente 747: llegada=2035.33, ventana=[2056, 2532], espera=20.6684
+
+Cliente 929: llegada=2163.9, ventana=[2335, 2722], espera=171.097
+
+Cliente 352: llegada=2637.92, ventana=[2662, 3211], espera=24.0845
+
+Cliente 159: llegada=2694.47, ventana=[2992, 3484], espera=297.528
+
+Cliente 791: llegada=3010.06, ventana=[3020, 3453], espera=9.93774
+
+Cliente 121: llegada=3159.53, ventana=[3528, 3998], espera=368.473
+
+Cliente 260: llegada=3709.21, ventana=[3942, 4262], espera=232.786
+
+Cliente 296: llegada=4049.24, ventana=[4079, 4572], espera=29.7631
+
+Cliente 854: llegada=4216.15, ventana=[5835, 6274], espera=1618.85
+
+Cliente 964: llegada=5882.36, ventana=[6127, 6596], espera=244.637
+
+Cliente 968: llegada=28.4334, ventana=[787, 1204], espera=758.567
+
+Cliente 334: llegada=886.811, ventana=[1077, 1607], espera=190.189
+
+Cliente 341: llegada=1117.63, ventana=[1270, 1669], espera=152.373
+
+Cliente 817: llegada=1330.6, ventana=[1476, 1950], espera=145.405
+
+Cliente 863: llegada=1564.62, ventana=[2768, 3240], espera=1203.38
+
+Cliente 707: llegada=2977.61, ventana=[3521, 4077], espera=543.388
+
+Cliente 66: llegada=3588.51, ventana=[5102, 5563], espera=1513.49
+
+Cliente 358: llegada=57.397, ventana=[745, 1286], espera=687.603
+
+Cliente 592: llegada=799.654, ventana=[2151, 2556], espera=1351.35
+
+Cliente 722: llegada=2249.95, ventana=[3219, 3753], espera=969.051
+
+Cliente 211: llegada=3265.35, ventana=[3497, 3928], espera=231.654
+
+Cliente 873: llegada=3749.21, ventana=[4691, 5173], espera=941.789
+
+Cliente 836: llegada=29.3428, ventana=[1809, 2270], espera=1779.66
+
+Cliente 700: llegada=1878.8, ventana=[3009, 3592], espera=1130.2
+
+Cliente 935: llegada=3115.48, ventana=[5198, 5684], espera=2082.52
+
+Cliente 821: llegada=5306.29, ventana=[5494, 5874], espera=187.71
+
+Cliente 691: llegada=5546.98, ventana=[5730, 6309], espera=183.023
+
+Cliente 564: llegada=9.43509, ventana=[499, 978], espera=489.565
+
+Cliente 183: llegada=655.706, ventana=[999, 1348], espera=343.294
+
+Cliente 569: llegada=1033.04, ventana=[542, 987], tardanza=46.0416
+
+Cliente 163: llegada=1153.93, ventana=[1306, 1764], espera=152.066
+
+Cliente 578: llegada=1331, ventana=[1760, 2195], espera=429
+
+Cliente 388: llegada=1894.32, ventana=[2115, 2620], espera=220.679
+
+Cliente 621: llegada=2137.17, ventana=[2200, 2711], espera=62.8345
+
+Cliente 122: llegada=2217, ventana=[3296, 3748], espera=1079
+
+Cliente 101: llegada=3429.65, ventana=[3660, 4142], espera=230.351
+
+Cliente 961: llegada=3708.38, ventana=[3724, 4233], espera=15.6152
+
+Cliente 745: llegada=3750.4, ventana=[3834, 4284], espera=83.5988
+
+Cliente 69: llegada=3891.3, ventana=[4049, 4530], espera=157.699
+
+Cliente 529: llegada=4155.74, ventana=[4217, 4691], espera=61.2631
+
+Cliente 727: llegada=4266.88, ventana=[4450, 4997], espera=183.117
+
+Cliente 320: llegada=4501.59, ventana=[4508, 4976], espera=6.40673
+
+Cliente 207: llegada=4523.83, ventana=[5147, 5552], espera=623.169
+
+Cliente 58: llegada=5334.02, ventana=[5735, 6216], espera=400.98
+
+Cliente 351: llegada=24.9271, ventana=[562, 982], espera=537.073
+
+Cliente 201: llegada=588.125, ventana=[1474, 2015], espera=885.875
+
+Cliente 112: llegada=1513.81, ventana=[1906, 2450], espera=392.193
+
+Cliente 353: llegada=2063.64, ventana=[2255, 2840], espera=191.363
+
+Cliente 82: llegada=2285.1, ventana=[2294, 2726], espera=8.90025
+
+Cliente 151: llegada=2359.56, ventana=[2832, 3268], espera=472.438
+
+Cliente 403: llegada=2864.02, ventana=[2958, 3399], espera=93.9773
+
+Cliente 956: llegada=3048.58, ventana=[3071, 3675], espera=22.4183
+
+Cliente 99: llegada=3221.45, ventana=[3750, 4226], espera=528.546
+
+Cliente 109: llegada=3807.76, ventana=[3893, 4441], espera=85.2402
+
+Cliente 945: llegada=3908.1, ventana=[4456, 4883], espera=547.901
+
+Cliente 380: llegada=4523.57, ventana=[4573, 5093], espera=49.4326
+
+Cliente 988: llegada=28.2829, ventana=[639, 1218], espera=610.717
+
+Cliente 840: llegada=665.125, ventana=[1522, 1991], espera=856.875
+
+Cliente 726: llegada=1714.4, ventana=[1905, 2442], espera=190.602
+
+Cliente 261: llegada=1951.24, ventana=[2342, 2922], espera=390.765
+
+Cliente 479: llegada=2380.79, ventana=[2677, 3181], espera=296.208
+
+Cliente 9: llegada=2821.94, ventana=[3373, 3894], espera=551.061
+
+Cliente 937: llegada=3593.55, ventana=[4227, 4688], espera=633.453
+
+Cliente 730: llegada=4285.51, ventana=[4705, 5053], espera=419.492
+
+Cliente 252: llegada=4732.89, ventana=[5595, 6033], espera=862.111
+
+Cliente 677: llegada=35.7245, ventana=[434, 918], espera=398.275
+
+Cliente 550: llegada=505.479, ventana=[523, 1038], espera=17.5215
+
+Cliente 451: llegada=562.732, ventana=[607, 1060], espera=44.2679
+
+Cliente 812: llegada=663.078, ventana=[1312, 1878], espera=648.922
+
+Cliente 893: llegada=1365.19, ventana=[773, 1249], tardanza=116.186
+
+Cliente 715: llegada=1402.02, ventana=[3393, 3844], espera=1990.98
+
+Cliente 577: llegada=3442.74, ventana=[4684, 5069], espera=1241.26
+
+Cliente 614: llegada=4723.15, ventana=[4743, 5322], espera=19.8452
+
+Cliente 270: llegada=4771.03, ventana=[5372, 5926], espera=600.972
+
+Cliente 436: llegada=78.7486, ventana=[274, 647], espera=195.251
+
+Cliente 313: llegada=508.054, ventana=[43, 482], tardanza=26.0541
+
+Cliente 251: llegada=529.716, ventana=[55, 479], tardanza=50.716
+
+Cliente 203: llegada=704.47, ventana=[231, 645], tardanza=59.4695
+
+Cliente 286: llegada=741.59, ventana=[2274, 2652], espera=1532.41
+
+Cliente 413: llegada=2370.36, ventana=[2593, 3083], espera=222.64
+
+Cliente 681: llegada=2641, ventana=[3356, 3863], espera=715
+
+Cliente 560: llegada=3502.74, ventana=[3661, 4124], espera=158.26
+
+Cliente 247: llegada=3761.47, ventana=[4693, 5172], espera=931.53
+
+Cliente 195: llegada=4937.76, ventana=[5099, 5445], espera=161.244
+
+Cliente 46: llegada=5170.1, ventana=[4583, 5110], tardanza=60.0983
+
+Cliente 759: llegada=5201.5, ventana=[5747, 6206], espera=545.499
+
+Cliente 731: llegada=116.092, ventana=[883, 1338], espera=766.908
+
+Cliente 599: llegada=911, ventana=[965, 1343], espera=54
+
+Cliente 549: llegada=987.207, ventana=[1231, 1701], espera=243.793
+
+Cliente 587: llegada=1458.79, ventana=[2241, 2764], espera=782.214
+
+Cliente 161: llegada=2293.43, ventana=[2428, 2995], espera=134.574
+
+Cliente 321: llegada=2441.16, ventana=[3313, 3866], espera=871.838
+
+Cliente 655: llegada=3348.5, ventana=[4903, 5324], espera=1554.5
+
+Cliente 465: llegada=4930.12, ventana=[5478, 5889], espera=547.883
+
+Cliente 665: llegada=5518.46, ventana=[5625, 6066], espera=106.537
+
+Cliente 625: llegada=5744.73, ventana=[5930, 6421], espera=185.269
+
+Cliente 329: llegada=5989.93, ventana=[6139, 6591], espera=149.07
+
+Cliente 973: llegada=6173.17, ventana=[6300, 6894], espera=126.834
+
+Cliente 168: llegada=434.766, ventana=[445, 926], espera=10.2343
+
+Cliente 530: llegada=483.018, ventana=[889, 1412], espera=405.982
+
+Cliente 54: llegada=982.317, ventana=[1310, 1795], espera=327.683
+
+Cliente 208: llegada=1333.93, ventana=[1914, 2450], espera=580.072
+
+Cliente 698: llegada=2003.73, ventana=[2548, 3085], espera=544.272
+
+Cliente 448: llegada=2648.62, ventana=[3535, 3996], espera=886.377
+
+Cliente 916: llegada=3670.95, ventana=[4192, 4571], espera=521.048
+
+Cliente 764: llegada=4302.36, ventana=[4345, 4932], espera=42.6382
+
+Cliente 130: llegada=4505.4, ventana=[4940, 5453], espera=434.595
+
+Cliente 495: llegada=4969.24, ventana=[4416, 4966], tardanza=3.23538
+
+Cliente 343: llegada=5054.26, ventana=[5384, 5709], espera=329.738
+
+Cliente 57: llegada=5422.16, ventana=[5812, 6205], espera=389.84
+
+Cliente 689: llegada=5830, ventana=[6032, 6456], espera=202
+
+Cliente 150: llegada=33.4429, ventana=[962, 1546], espera=928.557
+
+Cliente 231: llegada=1038.24, ventana=[1267, 1801], espera=228.762
+
+Cliente 633: llegada=1322.12, ventana=[1367, 1717], espera=44.8779
+
+Cliente 646: llegada=1451.01, ventana=[2087, 2595], espera=635.993
+
+Cliente 729: llegada=2116.24, ventana=[2628, 3178], espera=511.765
+
+Cliente 440: llegada=2649.66, ventana=[2931, 3377], espera=281.338
+
+Cliente 71: llegada=3338.79, ventana=[3378, 3881], espera=39.2092
+
+Cliente 292: llegada=3465.67, ventana=[3877, 4376], espera=411.333
+
+Cliente 56: llegada=3908.59, ventana=[4260, 4695], espera=351.413
+
+Cliente 566: llegada=4414.8, ventana=[4794, 5304], espera=379.201
+
+Cliente 333: llegada=4948.06, ventana=[4488, 4943], tardanza=5.06146
+
+Cliente 53: llegada=5020.68, ventana=[5493, 5916], espera=472.324
+
+Cliente 787: llegada=5514.18, ventana=[6192, 6705], espera=677.82
+
+Cliente 76: llegada=242.05, ventana=[277, 705], espera=34.9495
+
+Cliente 257: llegada=390.202, ventana=[454, 1066], espera=63.798
+
+Cliente 910: llegada=512.508, ventana=[893, 1435], espera=380.492
+
+Cliente 244: llegada=1337.68, ventana=[1451, 1901], espera=113.319
+
+Cliente 131: llegada=1496.47, ventana=[2036, 2447], espera=539.532
+
+Cliente 629: llegada=2512.63, ventana=[2595, 3091], espera=82.374
+
+Cliente 790: llegada=2732.8, ventana=[3297, 3728], espera=564.204
+
+Cliente 810: llegada=3342.7, ventana=[2724, 3341], tardanza=1.69879
+
+Cliente 516: llegada=3402.7, ventana=[3682, 4122], espera=279.301
+
+Cliente 768: llegada=3788.99, ventana=[4690, 5155], espera=901.01
+
+Cliente 93: llegada=4742.15, ventana=[5161, 5699], espera=418.846
+
+Cliente 272: llegada=5217.21, ventana=[5253, 5619], espera=35.7855
+
+Cliente 822: llegada=5322.03, ventana=[4745, 5159], tardanza=163.034
+
+Cliente 762: llegada=5353.99, ventana=[4958, 5345], tardanza=8.98839
+
+Cliente 294: llegada=5604.45, ventana=[5692, 6196], espera=87.5546
+
+Cliente 848: llegada=5781.5, ventana=[6448, 6955], espera=666.503
+
+Cliente 678: llegada=14.7774, ventana=[408, 896], espera=393.223
+
+Cliente 124: llegada=423.657, ventana=[782, 1213], espera=358.343
+
+Cliente 198: llegada=968.93, ventana=[1121, 1642], espera=152.07
+
+Cliente 484: llegada=1182.84, ventana=[1430, 1931], espera=247.155
+
+Cliente 494: llegada=1485.2, ventana=[1517, 1916], espera=31.7979
+
+Cliente 752: llegada=1586.59, ventana=[1983, 2453], espera=396.411
+
+Cliente 210: llegada=2004.66, ventana=[2473, 2879], espera=468.338
+
+Cliente 187: llegada=2588.54, ventana=[2765, 3305], espera=176.459
+
+Cliente 384: llegada=2794.1, ventana=[3417, 3796], espera=622.895
+
+Cliente 741: llegada=3446.24, ventana=[3860, 4384], espera=413.765
+
+Cliente 593: llegada=3894.08, ventana=[5228, 5666], espera=1333.92
+
+Cliente 506: llegada=5340.69, ventana=[5956, 6420], espera=615.312
+
+Cliente 39: llegada=97.0842, ventana=[375, 813], espera=277.916
+
+Cliente 736: llegada=710.361, ventana=[1056, 1559], espera=345.639
+
+Cliente 49: llegada=1247.2, ventana=[1294, 1786], espera=46.7986
+
+Cliente 835: llegada=1343.82, ventana=[1789, 2276], espera=445.185
+
+Cliente 996: llegada=1871.36, ventana=[1469, 1855], tardanza=16.363
+
+Cliente 788: llegada=2034.18, ventana=[1528, 2012], tardanza=22.176
+
+Cliente 106: llegada=2078.23, ventana=[2355, 2826], espera=276.773
+
+Cliente 660: llegada=2546.59, ventana=[2734, 3056], espera=187.406
+
+Cliente 382: llegada=2817.78, ventana=[2856, 3310], espera=38.2165
+
+Cliente 510: llegada=3020.17, ventana=[3085, 3499], espera=64.8264
+
+Cliente 827: llegada=3120.18, ventana=[2696, 3105], tardanza=15.1794
+
+Cliente 861: llegada=3203.47, ventana=[3477, 3958], espera=273.532
+
+Cliente 607: llegada=3587.73, ventana=[3896, 4341], espera=308.273
+
+Cliente 585: llegada=4063.8, ventana=[4742, 5269], espera=678.198
+
+Cliente 392: llegada=4764.17, ventana=[5530, 6060], espera=765.834
+
+Cliente 177: llegada=5645.76, ventana=[5766, 6242], espera=120.244
+
+Cliente 95: llegada=6002.52, ventana=[6294, 6713], espera=291.484
+
+Cliente 887: llegada=6380.15, ventana=[6871, 7278], espera=490.85
+
+Cliente 393: llegada=13.239, ventana=[412, 948], espera=398.761
+
+Cliente 832: llegada=491.354, ventana=[634, 1028], espera=142.646
+
+Cliente 616: llegada=677.061, ventana=[994, 1495], espera=316.939
+
+Cliente 865: llegada=1046.3, ventana=[1261, 1778], espera=214.703
+
+Cliente 110: llegada=1298.2, ventana=[1700, 2240], espera=401.797
+
+Cliente 657: llegada=1711.41, ventana=[2570, 3064], espera=858.586
+
+Cliente 13: llegada=2619.43, ventana=[3163, 3720], espera=543.57
+
+Cliente 572: llegada=3187.42, ventana=[4351, 4806], espera=1163.58
+
+Cliente 474: llegada=4516.23, ventana=[5086, 5588], espera=569.77
+
+Cliente 144: llegada=5147.62, ventana=[5536, 5939], espera=388.376
+
+Cliente 337: llegada=38.4324, ventana=[566, 1036], espera=527.568
+
+Cliente 561: llegada=620.688, ventana=[1185, 1724], espera=564.312
+
+Cliente 879: llegada=1270.01, ventana=[1277, 1823], espera=6.99005
+
+Cliente 635: llegada=1310.34, ventana=[1517, 2079], espera=206.657
+
+Cliente 892: llegada=1565.33, ventana=[1085, 1522], tardanza=43.3275
+
+Cliente 618: llegada=1755.54, ventana=[4076, 4731], espera=2320.46
+
+Cliente 895: llegada=4223.62, ventana=[4302, 4826], espera=78.377
+
+Cliente 464: llegada=4339.51, ventana=[4452, 4958], espera=112.486
+
+Cliente 978: llegada=4531.14, ventana=[4627, 5055], espera=95.8631
+
+Cliente 338: llegada=4736.49, ventana=[4951, 5439], espera=214.51
+
+Cliente 126: llegada=5262.86, ventana=[5612, 6079], espera=349.138
+
+Cliente 171: llegada=5770.88, ventana=[5794, 6251], espera=23.1249
+
+Cliente 476: llegada=54.2281, ventana=[1209, 1611], espera=1154.77
+
+Cliente 867: llegada=1342.75, ventana=[1759, 2342], espera=416.248
+
+Cliente 399: llegada=1830.81, ventana=[3613, 4132], espera=1782.19
+
+Cliente 186: llegada=3688.76, ventana=[3889, 4396], espera=200.235
+
+Cliente 235: llegada=70.1026, ventana=[356, 717], espera=285.897
+
+Cliente 284: llegada=373.071, ventana=[479, 935], espera=105.929
+
+Cliente 20: llegada=521.561, ventana=[1144, 1705], espera=622.439
+
+Cliente 288: llegada=1368.29, ventana=[1389, 1827], espera=20.7127
+
+Cliente 785: llegada=1402, ventana=[2141, 2568], espera=739
+
+Cliente 562: llegada=2221.64, ventana=[2415, 2933], espera=193.357
+
+Cliente 638: llegada=2487.31, ventana=[2810, 3381], espera=322.688
+
+Cliente 875: llegada=2856.12, ventana=[2921, 3457], espera=64.8752
+
+Cliente 88: llegada=3051.25, ventana=[3106, 3583], espera=54.7461
+
+Cliente 21: llegada=3193.53, ventana=[4168, 4642], espera=974.466
+
+Cliente 125: llegada=4190.17, ventana=[4692, 5222], espera=501.834
+
+Cliente 438: llegada=4739.34, ventana=[5554, 6135], espera=814.664
+
+Cliente 449: llegada=135.132, ventana=[755, 1199], espera=619.868
+
+Cliente 828: llegada=868.441, ventana=[1033, 1518], espera=164.559
+
+Cliente 598: llegada=1075.39, ventana=[1139, 1684], espera=63.6117
+
+Cliente 632: llegada=1204.95, ventana=[1626, 2183], espera=421.054
+
+Cliente 227: llegada=1794.29, ventana=[2161, 2613], espera=366.715
+
+Cliente 586: llegada=2251.71, ventana=[2347, 2881], espera=95.2893
+
+Cliente 761: llegada=2500.43, ventana=[2775, 3320], espera=274.569
+
+Cliente 379: llegada=3316.61, ventana=[3386, 3874], espera=69.3871
+
+Cliente 684: llegada=3408.04, ventana=[3458, 3893], espera=49.9584
+
+Cliente 884: llegada=3482.87, ventana=[3553, 3848], espera=70.1339
+
+Cliente 582: llegada=3723.79, ventana=[3781, 4279], espera=57.2066
+
+Cliente 643: llegada=3958.91, ventana=[3390, 3952], tardanza=6.90558
+
+Cliente 444: llegada=3989.52, ventana=[4574, 5055], espera=584.479
+
+Cliente 396: llegada=4655.69, ventana=[4691, 5246], espera=35.3059
+
+Cliente 348: llegada=4999.54, ventana=[5682, 6031], espera=682.459
+
+Cliente 27: llegada=5791.99, ventana=[5895, 6337], espera=103.014
+
+Cliente 792: llegada=40.0041, ventana=[625, 1204], espera=584.996
+
+Cliente 412: llegada=698.64, ventana=[938, 1361], espera=239.36
+
+Cliente 673: llegada=1540.04, ventana=[1089, 1535], tardanza=5.04458
+
+Cliente 373: llegada=1664.8, ventana=[1944, 2283], espera=279.197
+
+Cliente 15: llegada=1980.93, ventana=[2115, 2684], espera=134.074
+
+Cliente 443: llegada=2190.57, ventana=[2342, 2806], espera=151.432
+
+Cliente 424: llegada=2364, ventana=[2517, 3104], espera=153
+
+Cliente 367: llegada=2637.04, ventana=[2704, 3141], espera=66.9624
+
+Cliente 574: llegada=2810.75, ventana=[3042, 3517], espera=231.253
+
+Cliente 903: llegada=3166.94, ventana=[3467, 4017], espera=300.056
+
+Cliente 753: llegada=3621.03, ventana=[3911, 4472], espera=289.971
+
+Cliente 724: llegada=4001.78, ventana=[4015, 4588], espera=13.2225
+
+Cliente 311: llegada=4535.67, ventana=[4544, 5153], espera=8.33191
+
+Cliente 675: llegada=4750.56, ventana=[4247, 4665], tardanza=85.5594
+
+Cliente 361: llegada=4771.38, ventana=[4241, 4756], tardanza=15.3761
+
+Cliente 157: llegada=4801.9, ventana=[4858, 5320], espera=56.0977
+
+Cliente 652: llegada=4999.42, ventana=[6052, 6632], espera=1052.58
+
+Cliente 519: llegada=6200.96, ventana=[6964, 7355], espera=763.044
+
+Cliente 738: llegada=379.425, ventana=[1446, 1973], espera=1066.57
+
+Cliente 987: llegada=1512.84, ventana=[1994, 2505], espera=481.16
+
+Cliente 423: llegada=2019.81, ventana=[2580, 2977], espera=560.189
+
+Cliente 475: llegada=2626.12, ventana=[2786, 3269], espera=159.875
+
+Cliente 416: llegada=2994.89, ventana=[4113, 4577], espera=1118.11
+
+Cliente 148: llegada=4152.97, ventana=[4296, 4801], espera=143.033
+
+Cliente 620: llegada=4413.99, ventana=[4984, 5495], espera=570.013
+
+Cliente 590: llegada=5148.92, ventana=[5190, 5718], espera=41.0776
+
+Cliente 645: llegada=5333.14, ventana=[4885, 5328], tardanza=5.14016
+
+Cliente 695: llegada=5421.69, ventana=[5451, 5909], espera=29.3105
+
+Cliente 597: llegada=5567.21, ventana=[5598, 6033], espera=30.7855
+
+Cliente 185: llegada=21.6209, ventana=[1342, 1832], espera=1320.38
+
+Cliente 409: llegada=1374.53, ventana=[1895, 2339], espera=520.466
+
+Cliente 68: llegada=1908.61, ventana=[2124, 2694], espera=215.394
+
+Cliente 32: llegada=2276.28, ventana=[2279, 2788], espera=2.71712
+
+Cliente 913: llegada=2295.4, ventana=[3306, 3712], espera=1010.6
+
+Cliente 605: llegada=3323.28, ventana=[3373, 3782], espera=49.7199
+
+Cliente 119: llegada=3660.5, ventana=[4205, 4689], espera=544.501
+
+Cliente 478: llegada=4263.17, ventana=[4374, 4793], espera=110.834
+
+Cliente 297: llegada=4435.09, ventana=[3816, 4322], tardanza=113.088
+
+Cliente 422: llegada=4523.18, ventana=[4003, 4457], tardanza=66.176
+
+Cliente 683: llegada=4594.5, ventana=[4748, 5179], espera=153.497
+
+Cliente 733: llegada=5087.42, ventana=[4607, 5087], tardanza=0.419655
+
+Cliente 35: llegada=5178.25, ventana=[5408, 5873], espera=229.749
+
+Cliente 105: llegada=5427, ventana=[5874, 6344], espera=447
+
+Cliente 769: llegada=65.9441, ventana=[974, 1440], espera=908.056
+
+Cliente 378: llegada=1054.14, ventana=[1623, 2142], espera=568.859
+
+Cliente 631: llegada=1670.95, ventana=[1836, 2252], espera=165.053
+
+Cliente 55: llegada=1925.66, ventana=[2484, 2902], espera=558.34
+
+Cliente 224: llegada=2610.05, ventana=[3651, 4046], espera=1040.95
+
+Cliente 299: llegada=3677.55, ventana=[4812, 5409], espera=1134.45
+
+Cliente 692: llegada=4859.22, ventana=[5728, 6414], espera=868.784
+
+Cliente 402: llegada=5763.71, ventana=[6296, 6770], espera=532.29
+
+Cliente 100: llegada=6312.71, ventana=[6521, 7044], espera=208.292
+
+Cliente 950: llegada=6622.66, ventana=[6653, 7122], espera=30.3367
+
+Cliente 25: llegada=41.8414, ventana=[650, 1202], espera=608.159
+
+Cliente 500: llegada=726.573, ventana=[975, 1403], espera=248.427
+
+Cliente 274: llegada=1054.64, ventana=[1395, 1929], espera=340.358
+
+Cliente 783: llegada=1476.89, ventana=[1996, 2517], espera=519.115
+
+Cliente 217: llegada=2135.78, ventana=[2236, 2753], espera=100.224
+
+Cliente 800: llegada=2296.25, ventana=[2304, 2657], espera=7.75062
+
+Cliente 188: llegada=2331.46, ventana=[3089, 3501], espera=757.536
+
+Cliente 856: llegada=3184.07, ventana=[3503, 3920], espera=318.927
+
+Cliente 952: llegada=3580.91, ventana=[3991, 4374], espera=410.09
+
+Cliente 900: llegada=4077.93, ventana=[4260, 4759], espera=182.072
+
+Cliente 145: llegada=92.4261, ventana=[165, 534], espera=72.5739
+
+Cliente 793: llegada=420.839, ventana=[475, 984], espera=54.161
+
+Cliente 871: llegada=628.622, ventana=[884, 1303], espera=255.378
+
+Cliente 347: llegada=898.243, ventana=[1509, 2042], espera=610.757
+
+Cliente 794: llegada=1573.08, ventana=[1907, 2317], espera=333.917
+
+Cliente 853: llegada=2159.25, ventana=[3050, 3529], espera=890.745
+
+Cliente 26: llegada=3220.83, ventana=[3453, 3971], espera=232.175
+
+Cliente 340: llegada=3523.19, ventana=[3617, 4031], espera=93.8121
+
+Cliente 720: llegada=3698.03, ventana=[3808, 4322], espera=109.972
+
+Cliente 259: llegada=3912.25, ventana=[4006, 4491], espera=93.751
+
+Cliente 603: llegada=4242.31, ventana=[5177, 5776], espera=934.692
+
+Cliente 6: llegada=5336.64, ventana=[5782, 6275], espera=445.355
+
+Cliente 19: llegada=5826.53, ventana=[5329, 5803], tardanza=23.5254
+
+Cliente 825: llegada=36.4443, ventana=[438, 1044], espera=401.556
+
+Cliente 308: llegada=484.069, ventana=[660, 1256], espera=175.931
+
+Cliente 693: llegada=682.649, ventana=[1490, 2025], espera=807.351
+
+Cliente 262: llegada=1522.56, ventana=[1774, 2283], espera=251.439
+
+Cliente 79: llegada=1827.86, ventana=[2660, 3183], espera=832.137
+
+Cliente 342: llegada=2693.09, ventana=[2277, 2678], tardanza=15.0868
+
+Cliente 78: llegada=2710.3, ventana=[4856, 5316], espera=2145.7
+
+Cliente 441: llegada=4900.23, ventana=[5528, 6013], espera=627.766
+
+Cliente 430: llegada=5773.41, ventana=[6210, 6602], espera=436.592
+

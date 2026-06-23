@@ -1,0 +1,260 @@
+c1_2_1
+
+Semilla: 67
+Tiempo de computo: 87.1363 seg
+Valor Función Objetivo: 168630
+
+Distancia total recorrida: 2932.34
+Tiempo total de viaje: 23516.1
+Vehiculos usados: 24
+Tardanza total: 291.425
+Solución:
+
+Depósito 0(X=105.71, Y=75.81)
+    Vehículo 1:
+        Ruta:      D0 -> 21 -> 23 -> 182 -> 156 -> 168 -> 79 -> 96 -> 130 -> 28 -> 74 -> 149 -> D0
+        Carga:     190/200
+        Distancia: 171.691
+        Tiempo:    1210 seg
+    Vehículo 2:
+        Ruta:      D0 -> 62 -> 131 -> 44 -> 102 -> 146 -> 6 -> 122 -> 139 -> D0
+        Carga:     150/200
+        Distancia: 157.095
+        Tiempo:    877.095 seg
+    Vehículo 3:
+        Ruta:      D0 -> 133 -> 19 -> 192 -> 196 -> 97 -> 14 -> 89 -> 105 -> 15 -> 59 -> 198 -> D0
+        Carga:     180/200
+        Distancia: 103.416
+        Tiempo:    1165.78 seg
+    Vehículo 4:
+        Ruta:      D0 -> 45 -> 178 -> 27 -> 173 -> 154 -> 153 -> 169 -> 195 -> 52 -> 92 -> D0
+        Carga:     150/200
+        Distancia: 155.393
+        Tiempo:    1057.45 seg
+    Vehículo 5:
+        Ruta:      D0 -> 170 -> 134 -> 50 -> 112 -> 68 -> 76 -> D0
+        Carga:     110/200
+        Distancia: 128.967
+        Tiempo:    758.019 seg
+    Vehículo 6:
+        Ruta:      D0 -> 164 -> 66 -> 147 -> 129 -> 11 -> 61 -> 100 -> 64 -> 179 -> 109 -> D0
+        Carga:     200/200
+        Distancia: 127.939
+        Tiempo:    1035.88 seg
+    Vehículo 7:
+        Ruta:      D0 -> 20 -> 12 -> 160 -> 47 -> 91 -> 70 -> 162 -> D0
+        Carga:     190/200
+        Distancia: 105.359
+        Tiempo:    946.239 seg
+    Vehículo 8:
+        Ruta:      D0 -> 113 -> 73 -> 116 -> 24 -> D0
+        Carga:     60/200
+        Distancia: 120.289
+        Tiempo:    566.654 seg
+    Vehículo 9:
+        Ruta:      D0 -> 48 -> 26 -> 75 -> 163 -> 194 -> 145 -> 29 -> 87 -> 42 -> 123 -> D0
+        Carga:     180/200
+        Distancia: 139.499
+        Tiempo:    1128.47 seg
+    Vehículo 10:
+        Ruta:      D0 -> 148 -> 103 -> 197 -> 124 -> 141 -> 69 -> 110 -> D0
+        Carga:     150/200
+        Distancia: 123.167
+        Tiempo:    850.875 seg
+    Vehículo 11:
+        Ruta:      D0 -> 41 -> 85 -> 80 -> 31 -> 25 -> 172 -> 77 -> D0
+        Carga:     110/200
+        Distancia: 27.1848
+        Tiempo:    753.357 seg
+    Vehículo 12:
+        Ruta:      D0 -> 30 -> 120 -> 152 -> 40 -> 200 -> 136 -> 189 -> D0
+        Carga:     120/200
+        Distancia: 224.459
+        Tiempo:    1054.57 seg
+    Vehículo 13:
+        Ruta:      D0 -> 32 -> 171 -> 65 -> 86 -> 115 -> 94 -> 51 -> 174 -> D0
+        Carga:     160/200
+        Distancia: 168.847
+        Tiempo:    902.093 seg
+
+
+Depósito 1(X=26.17, Y=80.41)
+    Vehículo 1:
+        Ruta:      D1 -> 71 -> 9 -> 1 -> 99 -> 39 -> 107 -> D1
+        Carga:     110/200
+        Distancia: 88.6348
+        Tiempo:    1191.14 seg
+    Vehículo 2:
+        Ruta:      D1 -> 101 -> 144 -> 119 -> 166 -> 126 -> D1
+        Carga:     70/200
+        Distancia: 25.6348
+        Tiempo:    572.026 seg
+    Vehículo 3:
+        Ruta:      D1 -> 190 -> 5 -> 10 -> 193 -> 176 -> 36 -> 33 -> 121 -> 165 -> 188 -> D1
+        Carga:     200/200
+        Distancia: 121.171
+        Tiempo:    1028.73 seg
+    Vehículo 4:
+        Ruta:      D1 -> 177 -> 3 -> 88 -> 8 -> 186 -> 127 -> 98 -> 157 -> D1
+        Carga:     160/200
+        Distancia: 141.847
+        Tiempo:    889.366 seg
+    Vehículo 5:
+        Ruta:      D1 -> 161 -> 104 -> 18 -> 54 -> 185 -> 132 -> 7 -> D1
+        Carga:     130/200
+        Distancia: 109.901
+        Tiempo:    774.98 seg
+    Vehículo 6:
+        Ruta:      D1 -> 155 -> 78 -> 175 -> 13 -> 43 -> 2 -> 90 -> 67 -> 17 -> 53 -> D1
+        Carga:     140/200
+        Distancia: 110.914
+        Tiempo:    1059.12 seg
+    Vehículo 7:
+        Ruta:      D1 -> 57 -> 118 -> 83 -> 143 -> 46 -> 128 -> 106 -> 167 -> 34 -> 95 -> 158 -> D1
+        Carga:     160/200
+        Distancia: 129.057
+        Tiempo:    1139.24 seg
+    Vehículo 8:
+        Ruta:      D1 -> 93 -> 55 -> 135 -> 58 -> 184 -> 199 -> 37 -> 81 -> 138 -> 137 -> 183 -> D1
+        Carga:     180/200
+        Distancia: 88.539
+        Tiempo:    1110.86 seg
+    Vehículo 9:
+        Ruta:      D1 -> 35 -> 181 -> 117 -> 49 -> D1
+        Carga:     70/200
+        Distancia: 81.5147
+        Tiempo:    1032.2 seg
+    Vehículo 10:
+        Ruta:      D1 -> 60 -> 82 -> 180 -> 84 -> 191 -> 125 -> 4 -> 72 -> 108 -> D1
+        Carga:     160/200
+        Distancia: 138.186
+        Tiempo:    1082.61 seg
+    Vehículo 11:
+        Ruta:      D1 -> 114 -> 159 -> 38 -> 150 -> 22 -> 151 -> 16 -> 140 -> 187 -> 142 -> 111 -> 63 -> 56 -> D1
+        Carga:     200/200
+        Distancia: 143.632
+        Tiempo:    1329.34 seg
+
+
+=== Nodos Penalizados ===
+
+Cliente 21: llegada=55.288, ventana=[72, 141], espera=16.712
+
+Cliente 156: llegada=381.284, ventana=[307, 374], tardanza=7.28383
+
+Cliente 168: llegada=475.407, ventana=[507, 543], espera=31.5931
+
+Cliente 6: llegada=559.123, ventana=[478, 531], tardanza=28.1235
+
+Cliente 122: llegada=651.36, ventana=[568, 626], tardanza=25.3595
+
+Cliente 139: llegada=744.36, ventana=[659, 720], tardanza=24.3595
+
+Cliente 133: llegada=21.2758, ventana=[38, 93], espera=16.7242
+
+Cliente 19: llegada=145.205, ventana=[186, 253], espera=40.7953
+
+Cliente 196: llegada=372.828, ventana=[384, 430], espera=11.1716
+
+Cliente 59: llegada=948.327, ventana=[952, 992], espera=3.67281
+
+Cliente 45: llegada=16.9446, ventana=[19, 94], espera=2.05538
+
+Cliente 170: llegada=40.1188, ventana=[65, 126], espera=24.8812
+
+Cliente 112: llegada=340.828, ventana=[405, 459], espera=64.1716
+
+Cliente 68: llegada=540.541, ventana=[457, 518], tardanza=22.5412
+
+Cliente 76: llegada=635.926, ventana=[555, 610], tardanza=25.9264
+
+Cliente 164: llegada=47.6134, ventana=[49, 119], espera=1.38655
+
+Cliente 61: llegada=551.442, ventana=[556, 610], espera=4.55777
+
+Cliente 64: llegada=739, ventana=[741, 791], espera=2
+
+Cliente 20: llegada=7.32941, ventana=[33, 93], espera=25.6706
+
+Cliente 12: llegada=157.928, ventana=[196, 252], espera=38.0715
+
+Cliente 47: llegada=387.849, ventana=[392, 442], espera=4.15114
+
+Cliente 162: llegada=697.012, ventana=[840, 900], espera=142.988
+
+Cliente 73: llegada=159.562, ventana=[35, 92], tardanza=67.5616
+
+Cliente 116: llegada=256.27, ventana=[98, 166], tardanza=90.2698
+
+Cliente 24: llegada=380.635, ventana=[467, 511], espera=86.3646
+
+Cliente 48: llegada=20.7321, ventana=[101, 160], espera=80.2679
+
+Cliente 26: llegada=199.062, ventana=[201, 258], espera=1.93774
+
+Cliente 75: llegada=327.235, ventana=[334, 384], espera=6.76466
+
+Cliente 148: llegada=51.4241, ventana=[70, 141], espera=18.5759
+
+Cliente 110: llegada=668.868, ventana=[748, 800], espera=79.1318
+
+Cliente 41: llegada=5.82754, ventana=[95, 163], espera=89.1725
+
+Cliente 85: llegada=188, ventana=[193, 252], espera=5
+
+Cliente 80: llegada=284, ventana=[286, 341], espera=2
+
+Cliente 30: llegada=31.7663, ventana=[32, 102], espera=0.233662
+
+Cliente 152: llegada=233.07, ventana=[296, 347], espera=62.9302
+
+Cliente 40: llegada=387, ventana=[390, 434], espera=3
+
+Cliente 200: llegada=559.712, ventana=[604, 657], espera=44.288
+
+Cliente 136: llegada=713.105, ventana=[797, 874], espera=83.895
+
+Cliente 189: llegada=889.236, ventana=[895, 960], espera=5.76393
+
+Cliente 32: llegada=70.7531, ventana=[84, 147], espera=13.2469
+
+Cliente 71: llegada=4.0813, ventana=[561, 632], espera=556.919
+
+Cliente 9: llegada=653, ventana=[655, 721], espera=2
+
+Cliente 1: llegada=746.414, ventana=[750, 809], espera=3.58579
+
+Cliente 101: llegada=9.87001, ventana=[35, 91], espera=25.13
+
+Cliente 126: llegada=407.739, ventana=[479, 529], espera=71.2612
+
+Cliente 190: llegada=47.4453, ventana=[55, 128], espera=7.55469
+
+Cliente 177: llegada=58.4811, ventana=[86, 142], espera=27.5189
+
+Cliente 161: llegada=40.9204, ventana=[76, 144], espera=35.0796
+
+Cliente 155: llegada=43.6403, ventana=[79, 140], espera=35.3597
+
+Cliente 78: llegada=170.414, ventana=[173, 229], espera=2.58579
+
+Cliente 13: llegada=361.595, ventana=[364, 416], espera=2.40476
+
+Cliente 2: llegada=551.301, ventana=[553, 602], espera=1.69944
+
+Cliente 67: llegada=738.842, ventana=[745, 780], espera=6.15838
+
+Cliente 57: llegada=32.8198, ventana=[53, 123], espera=20.1802
+
+Cliente 93: llegada=18.6799, ventana=[51, 93], espera=32.3201
+
+Cliente 35: llegada=1.23976, ventana=[380, 440], espera=378.76
+
+Cliente 181: llegada=508.079, ventana=[720, 768], espera=211.921
+
+Cliente 60: llegada=52.796, ventana=[77, 132], espera=24.204
+
+Cliente 108: llegada=839.775, ventana=[950, 1003], espera=110.225
+
+Cliente 114: llegada=49.2891, ventana=[65, 133], espera=15.7109
+

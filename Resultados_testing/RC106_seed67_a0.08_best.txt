@@ -1,0 +1,126 @@
+RC106
+
+Semilla: 67
+Tiempo de computo: 1.08892 seg
+Valor Función Objetivo: 288445
+Cantidad de iteraciones: 50000
+Distancia total recorrida: 933.843
+Tiempo total de viaje: 1820.4
+Vehiculos usados: 8
+Tardanza total: 1374.43
+Solución:
+
+Depósito 0(X=64, Y=20.6)
+    Vehículo 1:
+        Ruta:      D0 -> 33 -> 28 -> 27 -> 26 -> 30 -> 32 -> 20 -> D0
+        Carga:     100/200
+        Distancia: 119.025
+        Tiempo:    218.569 seg
+    Vehículo 2:
+        Ruta:      D0 -> 18 -> 21 -> 23 -> 25 -> 24 -> D0
+        Carga:     90/200
+        Distancia: 71.4011
+        Tiempo:    181.037 seg
+    Vehículo 3:
+        Ruta:      D0 -> 19 -> 49 -> 22 -> D0
+        Carga:     90/200
+        Distancia: 54.6707
+        Tiempo:    137.25 seg
+    Vehículo 4:
+        Ruta:      D0 -> 29 -> 31 -> 34 -> 50 -> D0
+        Carga:     90/200
+        Distancia: 64.1944
+        Tiempo:    145.473 seg
+
+
+Depósito 1(X=28.23, Y=67.7)
+    Vehículo 1:
+        Ruta:      D1 -> 41 -> 40 -> 5 -> 46 -> 8 -> 12 -> D1
+        Carga:     110/200
+        Distancia: 155.335
+        Tiempo:    261.683 seg
+    Vehículo 2:
+        Ruta:      D1 -> 35 -> 42 -> 44 -> 3 -> 2 -> 7 -> 11 -> 48 -> D1
+        Carga:     150/200
+        Distancia: 256.274
+        Tiempo:    417.819 seg
+    Vehículo 3:
+        Ruta:      D1 -> 14 -> 47 -> 15 -> 16 -> 17 -> 13 -> 9 -> 10 -> D1
+        Carga:     140/200
+        Distancia: 101.82
+        Tiempo:    223.341 seg
+    Vehículo 4:
+        Ruta:      D1 -> 39 -> 38 -> 36 -> 37 -> 43 -> 1 -> 45 -> 4 -> 6 -> D1
+        Carga:     200/200
+        Distancia: 111.123
+        Tiempo:    235.224 seg
+
+
+=== Nodos Penalizados ===
+
+Cliente 33: llegada=21.456, ventana=[51, 111], espera=29.544
+
+Cliente 20: llegada=185.867, ventana=[107, 167], tardanza=18.8674
+
+Cliente 18: llegada=25.3645, ventana=[72, 132], espera=46.6355
+
+Cliente 25: llegada=111, ventana=[124, 184], espera=13
+
+Cliente 19: llegada=24.4205, ventana=[57, 117], espera=32.5795
+
+Cliente 49: llegada=69, ventana=[89, 149], espera=20
+
+Cliente 29: llegada=29.7214, ventana=[52, 112], espera=22.2786
+
+Cliente 34: llegada=77, ventana=[96, 156], espera=19
+
+Cliente 41: llegada=30.652, ventana=[77, 137], espera=46.348
+
+Cliente 5: llegada=147.198, ventana=[40, 100], tardanza=47.198
+
+Cliente 46: llegada=162.583, ventana=[98, 158], tardanza=4.5832
+
+Cliente 8: llegada=175.583, ventana=[76, 136], tardanza=39.5832
+
+Cliente 12: llegada=221.276, ventana=[49, 109], tardanza=112.276
+
+Cliente D1: llegada=261.683, ventana=[0, 240], tardanza=21.6826
+
+Cliente 35: llegada=42.4547, ventana=[124, 184], espera=81.5453
+
+Cliente 42: llegada=147, ventana=[33, 93], tardanza=54
+
+Cliente 44: llegada=159, ventana=[49, 109], tardanza=50
+
+Cliente 3: llegada=202.136, ventana=[94, 154], tardanza=48.1361
+
+Cliente 2: llegada=222.136, ventana=[35, 95], tardanza=127.136
+
+Cliente 7: llegada=239.136, ventana=[64, 124], tardanza=115.136
+
+Cliente 11: llegada=284.829, ventana=[44, 104], tardanza=180.829
+
+Cliente 48: llegada=343.625, ventana=[124, 184], tardanza=159.625
+
+Cliente D1: llegada=417.819, ventana=[0, 240], tardanza=177.819
+
+Cliente 14: llegada=32.4796, ventana=[35, 95], espera=2.52042
+
+Cliente 17: llegada=90, ventana=[129, 189], espera=39
+
+Cliente 9: llegada=165.18, ventana=[76, 136], tardanza=29.1803
+
+Cliente 10: llegada=180.18, ventana=[104, 164], tardanza=16.1803
+
+Cliente 39: llegada=34.0679, ventana=[36, 96], espera=1.93208
+
+Cliente 38: llegada=48, ventana=[60, 120], espera=12
+
+Cliente 37: llegada=88.831, ventana=[109, 169], espera=20.169
+
+Cliente 45: llegada=185.271, ventana=[37, 97], tardanza=88.2713
+
+Cliente 4: llegada=197.271, ventana=[126, 186], tardanza=11.2713
+
+Cliente 6: llegada=212.656, ventana=[80, 140], tardanza=72.6564
+
